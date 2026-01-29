@@ -9,7 +9,7 @@ function TopBar() {
       <div className="top-bar-content">
         <div className="app-title">
           <span className="app-icon">🌾</span>
-          <h1>CROPTERA</h1>
+          <h1>WELCOME TO CROPTERA</h1>
         </div>
         <div className="search-container">
           <input

@@ -3,6 +3,9 @@ import TopBar from './components/TopBar';
 import HomePage from './components/HomePage';
 import BottomNav from './components/BottomNav';
 import CameraPage from './components/CameraPage';
+import About from './components/About';
+import Weather from './components/Weather';
+import History from './components/History';
 import './App.css';
 
 function App() {
@@ -15,11 +18,11 @@ function App() {
       case 'camera':
         return <CameraPage />;
       case 'weather':
-        return <div className="page-placeholder">🌤️ Weather - Coming Soon</div>;
-      case 'calendar':
-        return <div className="page-placeholder">📅 Calendar - Coming Soon</div>;
+        return <Weather />;
+      case 'history':
+        return <History />;
       case 'about':
-        return <div className="page-placeholder">ℹ️ About - Coming Soon</div>;
+        return <About />;
       default:
         return <HomePage />;
     }

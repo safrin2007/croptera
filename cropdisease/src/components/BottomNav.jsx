@@ -5,7 +5,7 @@ function BottomNav({ currentPage, setCurrentPage }) {
     { id: 'home', icon: '🏠', label: 'Home' },
     { id: 'weather', icon: '🌤️', label: 'Weather' },
     { id: 'camera', icon: '📷', label: 'Camera', isMain: true },
-    { id: 'calendar', icon: '📅', label: 'Calendar' },
+    { id: 'calendar', icon: '📅', label: 'History' },
     { id: 'about', icon: 'ℹ️', label: 'About' },
   ];
 
