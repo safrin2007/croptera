@@ -1,0 +1,245 @@
+.home-page {
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.page-header h2 {
+  color: #2d5016;
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.page-header p {
+  color: #666;
+  font-size: 1rem;
+}
+
+.crops-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.crop-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 2px solid transparent;
+}
+
+.crop-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(45, 80, 22, 0.15);
+  border-color: #8bc34a;
+}
+
+.crop-image {
+  font-size: 3.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.crop-info h3 {
+  color: #2d5016;
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.crop-season {
+  color: #999;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+/* Recent Analyses Section */
+.recent-section {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.recent-section h3 {
+  color: #2d5016;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.analyses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.analysis-card {
+  background: #f9fdf7;
+  border: 1px solid #e8f5e9;
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.analysis-card:hover {
+  border-color: #8bc34a;
+  transform: translateX(5px);
+}
+
+.analysis-info h4 {
+  color: #2d5016;
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.disease-name {
+  color: #d32f2f;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.analysis-date {
+  color: #999;
+  font-size: 0.75rem;
+}
+
+.severity-badge {
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.severity-badge.high {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.severity-badge.moderate {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.severity-badge.low {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 1rem;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 500px;
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+  position: relative;
+}
+
+.close-button {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #f5f5f5;
+  border: none;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #666;
+}
+
+.close-button:hover {
+  background: #e0e0e0;
+}
+
+.modal-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.modal-icon {
+  font-size: 5rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.modal-header h2 {
+  color: #2d5016;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.modal-season {
+  color: #666;
+  font-size: 0.95rem;
+  background: #f5f5f5;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.modal-section {
+  margin-bottom: 2rem;
+}
+
+.modal-section h3 {
+  color: #2d5016;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.modal-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.modal-section li {
+  background: #f9fdf7;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 10px;
+  border-left: 4px solid #8bc34a;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .crops-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .crop-image {
+    font-size: 3rem;
+  }
+}
